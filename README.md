@@ -55,13 +55,13 @@ setx OPENAI_API_KEY="your-key-here"
 In *package.json* replace `commonjs` by `module`.
 
 ## Implementation
-1. Create the AI module
+1. Create the AI middelware
 
 ```batch
 echo // AI module > ai-module.js 
 ```
 
-2. Create the API module
+2. Create the API middleware
 
 ```batch
 echo // API module > api-module.js
