@@ -58,28 +58,22 @@ In *package.json* replace `commonjs` by `module`.
 1. Create the AI middelware
 
 ```batch
-echo // AI module > ai-module.js 
+echo // AI module > openai.js 
 ```
 
 2. Create the API middleware
 
 ```batch
-echo // API module > api-module.js
+echo // API module > server.js
 ```
 
 ## Usage 
 
-### AI module
-
-```batch
-node ai-module.js
-```
 
 ### API module
 
 ```batch
-node api-module.js
+node .\server.js
 ```
 
-
-
+Click on the URL, http://localhost:3000/openai?content=HelloWorld

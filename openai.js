@@ -3,7 +3,8 @@
 
 import OpenAI from 'openai'
 
-export default async function getCompletion(req) {
+export default async function invokeOpenAI(userInput) {
+  console.log('User input received at invokeOpenAI function= ', userInput.content)
   const client = new OpenAI({
     apiKey: process.env['OPENAI_API_KEY'], // This is the default and can be omitted
   })
@@ -11,12 +12,12 @@ export default async function getCompletion(req) {
   const messages = [
     {
       role:"developer",
-      content:"Make these suggestions thoughtful and practical. Your response must be under 100 words. Skip intros and conclusions. Only output gift suggestions."
+      content:"Your are a helpful assistant."
     },
 
     {
       role:"user",
-      content:"Suggest a gift for someone who loves to dance."
+      content: userInput.content
     }
 
 
@@ -30,6 +31,6 @@ export default async function getCompletion(req) {
 
   // console.log(completion.choices[0].message.content)
 
-  console.log(completion.choices[0].message)
-  return completion.choices[0].message
+  console.log('LLM Response: ', completion.choices[0].message)
+  return completion.choices[0].message.content
 }
