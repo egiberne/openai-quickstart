@@ -8,7 +8,11 @@ It is an introduction to learn the AI Engineering fundatmantal with coding with 
 
 ## Install
 
-0. Open a CMD terminal 
+0. Open a CMD terminal
+
+```batch
+c:\windows\system32\cmd.exe
+```
 
 1. Install the HTTP server runtime
 
@@ -64,13 +68,13 @@ echo // API module > server.js
 ## Usage 
 
 
-### API module
-
+1. Run the API server
 ```batch
 node .\server.js
 ```
 
-Click on the hyperlink, http://localhost:3000/openai?content=HelloWorld
+2. Generate the text
+Click on the hyperlink, http://localhost:3000/generate\v1?content=HelloWorld
 
 OR 
 

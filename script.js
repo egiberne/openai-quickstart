@@ -2,6 +2,10 @@
 // https://developers.openai.com/api/reference/typescript/resources/chat/subresources/completions/methods/create
 
 import OpenAI from 'openai'
+import {config} from 'dotenv'
+
+config({ path: './asset/.env' }) 
+
 
 const client = new OpenAI({
     apiKey: process.env['OPENAI_API_KEY'], // This is the default and can be omitted
@@ -16,18 +20,15 @@ export default async function generateV1(userInput) {
       role:"developer",
       content:"Your are a helpful assistant."
     },
-
     {
       role:"user",
       content: userInput.content
     }
-
-
   ] 
 
 
   const completion = await client.chat.completions.create({
-    model: 'gpt-5.5',
+    model: process.env['AI_MODEL'] ,
     messages 
   });
 
@@ -42,30 +43,27 @@ export default async function generateV1(userInput) {
 
 
 export async function generateV2(req, res) {
- 
 
+   console.log('Request received at /generate/v2 endpoint= ', req.query)
   
   const messages = [
     {
       role:"developer",
-      content:"Your are a helpful assistant."
+      content:"In plain English, introduce yourself by the one thing you can do to help. Explain, why you can help the user for 2 reasons. Provide a short list of 3 ways you can help the user.",
     },
 
     {
       role:"user",
       content: req.query.content
     }
-
-
   ] 
-
 
   const completion = await client.chat.completions.create({
     model: 'gpt-5.5',
     messages 
   });
 
-  // console.log('LLM Response received at /generate/v2 endpoint= ', result)
-  res.send(result)
+  console.log('LLM Response received at /generate/v2 endpoint= ', completion.choices[0].message)
+  res.send(completion.choices[0].message.content)
   
 }
