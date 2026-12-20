@@ -14,12 +14,13 @@ app.get('/',(req,res) => {
 
 // Middleware to leverage OpenAI models
 app.get('/openai',(req,res) => {
-        console.log('Request received at /openai endpoint= ', req.query)
+        // console.log('Request received at /openai endpoint= ', req.query)
         invokeOpenAI(req.query).then((result)=>{
+            // console.log('LLM Response received at /openai endpoint= ', result)
             res.send(result)
         })
     })
 
 app.listen(3000, ()=>{
-        console.log('Http Server receives requests and queries, http://localhost:3000/openai?content=HelloWorld')
+        // console.log('Http Server receives requests and queries, http://localhost:3000/openai?content=HelloWorld')
     })

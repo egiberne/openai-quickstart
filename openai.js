@@ -4,7 +4,7 @@
 import OpenAI from 'openai'
 
 export default async function invokeOpenAI(userInput) {
-  console.log('User input received at invokeOpenAI function= ', userInput.content)
+  // console.log('User input received at invokeOpenAI function= ', userInput.content)
   const client = new OpenAI({
     apiKey: process.env['OPENAI_API_KEY'], // This is the default and can be omitted
   })
@@ -31,6 +31,9 @@ export default async function invokeOpenAI(userInput) {
 
   // console.log(completion.choices[0].message.content)
 
-  console.log('LLM Response: ', completion.choices[0].message)
-  return completion.choices[0].message.content
+  // console.log('LLM Response: ', completion.choices[0].message)
+  // Return message content 
+  // return completion.choices[0].message.content
+  // Return message object
+  return completion.choices[0].message
 }

@@ -69,4 +69,12 @@ echo // API module > server.js
 node .\server.js
 ```
 
-Click on the URL, http://localhost:3000/openai?content=HelloWorld
+Click on the hyperlink, http://localhost:3000/openai?content=HelloWorld
+
+OR 
+
+Click on the button, Generate.
+
+
+
+
