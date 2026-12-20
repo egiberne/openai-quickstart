@@ -1,25 +1,26 @@
 import express from 'express'
 import cors from 'cors'
-import invokeOpenAI from './openai.js'
+import generateV1 from './script.js'
+
 
 const app = express()
 
 app.use(cors())
 
-// Middleware to test the API
-app.get('/',(req,res) => {
-        res.send({ message: 'Hello World' })
-
-    })
 
 // Middleware to leverage OpenAI models
-app.get('/openai',(req,res) => {
+app.get('/generate/v1',(req,res) => {
         // console.log('Request received at /openai endpoint= ', req.query)
-        invokeOpenAI(req.query).then((result)=>{
+        generateV1(req.query).then((result)=>{
             // console.log('LLM Response received at /openai endpoint= ', result)
             res.send(result)
         })
     })
+
+
+// app.get('/generate/v2', generateV2)
+
+
 
 app.listen(3000, ()=>{
         // console.log('Http Server receives requests and queries, http://localhost:3000/openai?content=HelloWorld')

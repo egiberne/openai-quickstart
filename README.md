@@ -8,6 +8,8 @@ It is an introduction to learn the AI Engineering fundatmantal with coding with 
 
 ## Install
 
+0. Open a CMD terminal 
+
 1. Install the HTTP server runtime
 
 ```batch
@@ -28,7 +30,6 @@ npm install openai
 npm install express
 
 ```
-
 4. Install the Cross-Origine Resource Sharing
 
 ```batch
@@ -51,7 +52,7 @@ In *package.json* replace `commonjs` by `module`.
 1. Create the AI middelware
 
 ```batch
-echo // AI module > openai.js 
+echo // AI module > script.js 
 ```
 
 2. Create the API middleware
@@ -73,7 +74,7 @@ Click on the hyperlink, http://localhost:3000/openai?content=HelloWorld
 
 OR 
 
-Click on the button, Generate.
+Click on the button, Generate #1.
 
 
 
