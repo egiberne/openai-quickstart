@@ -29,14 +29,7 @@ npm install express
 
 ```
 
-4. Install the webserver dependencies
-
-```batch
-npm install http-server
-
-```
-
-5. Install the Cross-Origine Resource Sharing
+4. Install the Cross-Origine Resource Sharing
 
 ```batch
 npm install cors
@@ -50,7 +43,7 @@ npm install cors
 setx OPENAI_API_KEY="your-key-here"
 ```
 
-2. Set ES modules
+2. Set Javascript ES modules
 
 In *package.json* replace `commonjs` by `module`.
 
