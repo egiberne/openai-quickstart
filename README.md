@@ -21,23 +21,28 @@ curl -O "https://nodejs.org/dist/v26.13.0/node-v26.13.0-x64.msi"
 msiexec /i  node-v26.13.0-x64.msi
 ```
 
-2. Install the AI dependencies
+2. Install the module for AI
 
 ```batch
 npm init -y
 npm install openai
 ```
 
-3. Install the API dependencies
+3. Install the module for API
 
 ```batch
 npm install express
 
 ```
-4. Install the Cross-Origine Resource Sharing
+4. Install the module for CORS | Cross-Origine Resource Sharing
 
 ```batch
 npm install cors
+```
+5. Install the module for configuration storage
+
+```batch
+npm install dotenv
 ```
 
 ## Requirement
