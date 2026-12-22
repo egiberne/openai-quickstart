@@ -40,7 +40,7 @@ npm install express
 npm install cors
 ```
 
-## Configure
+## Requirement
 
 1. Set your OpenAI API key
 
@@ -52,7 +52,7 @@ setx OPENAI_API_KEY="your-key-here"
 
 In *package.json* replace `commonjs` by `module`.
 
-## Implementation
+## Structure
 1. Create the AI middelware
 
 ```batch
