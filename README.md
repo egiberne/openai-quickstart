@@ -1,98 +1,52 @@
-# ai engineering 
+# OpenAI Quickstart
 
-Quickstart to OpenAI Engineering.
-
-## Description
-
-It is an introduction to learn the AI Engineering fundatmantal with coding with Open AI library.
+A small learning project that uses the OpenAI API from a Node.js and Express server, with a simple browser-based frontend.
 
 ## Install
 
-0. Open a CMD terminal
+Install [Node.js LTS](https://nodejs.org/), which includes npm. Open Command Prompt in the project directory and install the project dependencies:
 
-```batch
-c:\windows\system32\cmd.exe
+```cmd
+npm install
 ```
 
-1. Install the javascript runtime
+Create `asset\.env` and add your OpenAI API key and the model name used by both generation endpoints:
 
-```batch
-curl -O "https://nodejs.org/dist/v26.13.0/node-v26.13.0-x64.msi"
-msiexec /i  node-v26.13.0-x64.msi
+```text
+OPENAI_API_KEY=your-api-key
+AI_MODEL=your-model-name
 ```
 
-2. Install the module for the web browser
+Replace the example values with your own. Keep the API key private; `.env` files are ignored by Git in this project. Both `/generate/v1` and `/generate/v2` use the model specified by `AI_MODEL`.
 
-```batch
+## Usage
 
-npm install http-server
+Run the following commands from the project directory. In one Command Prompt, start the API server:
 
-```
-
-3. Install the module for AI application
-
-```batch
-npm init -y
-npm install openai
-```
-
-4. Install the module for API server
-
-```batch
-npm install express
-
-```
-5. Install the module for CORS | Cross-Origine Resource Sharing
-
-```batch
-npm install cors
-```
-6. Install the module for configuration storage
-
-```batch
-npm install dotenv
-```
-
-## Requirement
-
-1. Set your OpenAI API key
-
-```batch
-setx OPENAI_API_KEY="your-key-here"
-```
-
-2. Set Javascript ES modules
-
-In *package.json* replace `commonjs` by `module`.
-
-## Structure
-1. Create the AI middelware
-
-```batch
-echo // AI module > script.js 
-```
-
-2. Create the API middleware
-
-```batch
-echo // API module > server.js
-```
-
-## Usage 
-
-
-1. Run the API server
-```batch
+```cmd
 node .\server.js
 ```
 
-2. Generate the text
-Click on the hyperlink, http://localhost:3000/generate\v1?content=HelloWorld
+To use the browser interface, open a second Command Prompt in the project directory. Copy only the frontend files into a temporary folder and serve them locally; this avoids serving the project files and configuration alongside the page:
 
-OR 
+```cmd
+mkdir "%TEMP%\oq-ui"
+copy index.html "%TEMP%\oq-ui"
+copy index.js "%TEMP%\oq-ui"
+npx http-server "%TEMP%\oq-ui" -p 8080 -a 127.0.0.1
+```
 
-Click on the button, Generate #1.
+Open http://localhost:8080. Use **Generate #1** for `/generate/v1`, or submit the form for `/generate/v2`. Keep both terminals running while using the page; press `Ctrl+C` in each terminal to stop the servers.
 
+You can also try either API endpoint directly in a browser:
 
+- http://localhost:3000/generate/v1?content=HelloWorld
+- http://localhost:3000/generate/v2?content=HelloWorld
 
+## Contributing
 
+TBD
+
+## License
+
+MIT

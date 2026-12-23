@@ -59,7 +59,7 @@ export async function generateV2(req, res) {
   ] 
 
   const completion = await client.chat.completions.create({
-    model: 'gpt-5.5',
+    model: process.env['AI_MODEL'] ,
     messages 
   });
 
