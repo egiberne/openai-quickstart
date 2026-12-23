@@ -14,32 +14,40 @@ It is an introduction to learn the AI Engineering fundatmantal with coding with 
 c:\windows\system32\cmd.exe
 ```
 
-1. Install the HTTP server runtime
+1. Install the javascript runtime
 
 ```batch
 curl -O "https://nodejs.org/dist/v26.13.0/node-v26.13.0-x64.msi"
 msiexec /i  node-v26.13.0-x64.msi
 ```
 
-2. Install the module for AI
+2. Install the module for the web browser
+
+```batch
+
+npm install http-server
+
+```
+
+3. Install the module for AI application
 
 ```batch
 npm init -y
 npm install openai
 ```
 
-3. Install the module for API
+4. Install the module for API server
 
 ```batch
 npm install express
 
 ```
-4. Install the module for CORS | Cross-Origine Resource Sharing
+5. Install the module for CORS | Cross-Origine Resource Sharing
 
 ```batch
 npm install cors
 ```
-5. Install the module for configuration storage
+6. Install the module for configuration storage
 
 ```batch
 npm install dotenv
