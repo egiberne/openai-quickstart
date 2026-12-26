@@ -8,7 +8,7 @@ config({ path: './asset/.env' })
 
 
 const client = new OpenAI({
-    apiKey: process.env['OPENAI_API_KEY'], // This is the default and can be omitted
+    apiKey: process.env['API_KEY'], // This is the default and can be omitted
   })
 
 export default async function generateV1(userInput) {
