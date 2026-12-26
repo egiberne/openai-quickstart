@@ -13,7 +13,7 @@ npm install
 Create `asset\.env` and add your OpenAI API key and the model name used by both generation endpoints:
 
 ```text
-OPENAI_API_KEY=your-api-key
+API_KEY=your-api-key
 AI_MODEL=your-model-name
 ```
 
