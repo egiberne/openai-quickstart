@@ -3,8 +3,7 @@
 
 import OpenAI from 'openai'
 import {config} from 'dotenv'
-
-config({ path: './asset/.env' }) 
+// config({ path: './asset/.env' }) 
 
 
 const client = new OpenAI({
