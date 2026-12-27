@@ -2,8 +2,9 @@
 // https://developers.openai.com/api/reference/typescript/resources/chat/subresources/completions/methods/create
 
 import OpenAI from 'openai'
-import {config} from 'dotenv'
-// config({ path: './asset/.env' }) 
+
+import 'dotenv/config'
+
 
 
 const client = new OpenAI({
