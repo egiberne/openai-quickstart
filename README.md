@@ -6,6 +6,9 @@ A small learning project that uses the OpenAI API from a Node.js and Express ser
 # Feature
 
 ## Stack
+- **Backend**: Node.js, Express
+- **Frontend**: HTML, CSS, Vanilla JavaScript
+- **AI**: OpenAI API
 
 ## Structure
 
