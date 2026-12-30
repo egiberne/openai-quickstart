@@ -2,7 +2,16 @@
 
 A small learning project that uses the OpenAI API from a Node.js and Express server, with a simple browser-based frontend.
 
+
+# Feature
+
+## Stack
+
+## Structure
+
 ## Install
+
+### Dependencies
 
 Install [Node.js LTS](https://nodejs.org/), which includes npm. Open Command Prompt in the project directory and install the project dependencies:
 
@@ -18,6 +27,8 @@ AI_MODEL=your-model-name
 ```
 
 Replace the example values with your own. Keep the API key private; `.env` files are ignored by Git in this project. Both `/generate/v1` and `/generate/v2` use the model specified by `AI_MODEL`.
+
+### Environment
 
 ## Usage
 
